@@ -16,4 +16,4 @@ get-command  --- lists all the command available in current computer
 
 get-command *process  --- Show me all commands that have the word process
 
-
+show-command get-eventlog  ---
